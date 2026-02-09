@@ -3,3 +3,6 @@ dist/
 .next/
 .env
 *.db
+*.db-shm
+*.db-wal
+.gitkeep
